@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>its.ariadna</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuente Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="light-mode">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">Its Ariadna</div>
+
+    <!-- MENU HAMBURGUESA -->
+    <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <button id="theme-toggle" class="theme-button" aria-label="Cambiar tema">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="theme-icon" viewBox="0 0 16 16">
+        <path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278"/>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- SECCIÓN CENTRAL -->
+  <div class="container">
+    <div class="text-container">
+      <h1>Hola, soy <span class="blue-text">Ariadna</span></h1>
+      <p class="subtitle">Developer Node.js & Community Manager</p>
+    </div>
+    <img src="albapfp.png" alt="Mi foto">
+  </div>
+
+  <!-- SOBRE MI -->
+  <section id="sobre-mi" class="about">
+    <h2 class="section-title">Sobre mí</h2>
+    <div class="about-container">
+      <div class="about-card">
+        <h3>Discord Developer & Community Manager</h3>
+        <p>Soy Ariadna, me encanta crear bots con Node.js y mejorar comunidades digitales. Me apasiona gestionar comunidades y aportar valor a cada proyecto.</p>
+        <div class="about-icons" style="display: flex; justify-content: center; gap: 40px;">
+          <div class="icon-item">
+            <span>Node.js</span>
+          </div>
+          <div class="icon-item">
+            <span>Bots Discord</span>
+          </div>
+          <div class="icon-item">
+            <span>Comunidades</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section id="experiencia" class="experience-section">
+    <div class="experience-container">
+      <div class="experience-card">
+        <h2>Discord Developer</h2>
+        <p>2025 Node.js</p>
+      </div>
+      <div class="experience-card">
+        <h2>Manager Minecraft</h2>
+        <p>Manager de Servidores & Comunidades</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="projects-section">
+    <h2 class="section-title">Proyectos</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="icons/droidelogo2.png" alt="Proyecto 1">
+        <h3>Droide Community</h3>
+        <p>Desarrolladora y Administradora.</p>
+        <div class="project-tags">
+          <span>Minecraft</span>
+          <span>Comunidad</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="icons/demeter2.png" alt="Proyecto 2">
+        <h3>Demeter Network</h3>
+        <p>CEO. Desarrolladora del bot oficial y Community Manager</p>
+        <div class="project-tags">
+          <span>Bot</span>
+          <span>Comunidad</span>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="icons/island2.png" alt="Proyecto 3">
+        <h3>Island Network</h3>
+        <p>Developer y Desarrolladora.</p>
+        <div class="project-tags">
+          <span>Servidor</span>
+          <span>Node.js</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact-section">
+    <h2 class="section-title">Contacto</h2>
+    <div class="contact-container">
+      <a href="https://discord.com/users/1133762193041666178" target="_blank" class="contact-link">Discord</a>
+      <a href="https://www.instagram.com/adara.alba/" target="_blank" class="contact-link">Instagram</a>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
